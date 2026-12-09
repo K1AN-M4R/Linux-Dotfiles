@@ -208,3 +208,5 @@ exec_always --no-startup-id picom --config ~/.config/picom/picom.conf
 bindsym $mod+Shift+p exec systemctl poweroff
 
 exec_always xrdb -merge ~/.Xresources
+
+bindsym $mod+Shift+s exec systemctl suspend
