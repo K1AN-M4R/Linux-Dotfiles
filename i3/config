@@ -206,10 +206,5 @@ smart_gaps on
 exec_always --no-startup-id picom --config ~/.config/picom/picom.conf
 
 bindsym $mod+Shift+p exec systemctl poweroff
-exec_always --no-startup-id feh --bg-fill ~/Pictures/Wallpapers/67.jpg
-
-exec_always xsetroot -cursor_name left_ptr
 
 exec_always xrdb -merge ~/.Xresources
-
-exec_always xsetroot -cursor_name left_ptr
