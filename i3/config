@@ -210,3 +210,7 @@ bindsym $mod+Shift+p exec systemctl poweroff
 exec_always xrdb -merge ~/.Xresources
 
 bindsym $mod+Shift+s exec systemctl suspend
+
+bindsym Print exec xfce4-screenshooter -r
+bindsym Shift+Print exec xfce4-screenshooter -f
+bindsym $mod+Print exec xfce4-screenshooter -w
