@@ -61,10 +61,5 @@ Linux-Dotfiles/
 ├── polybar/
 ├── kitty/
 ├── vim/
-├── README.md
-└── LICENSE
+└── README.md
 ```
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
