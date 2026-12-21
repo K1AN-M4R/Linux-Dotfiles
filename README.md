@@ -12,6 +12,7 @@ A collection of configurations focused on a clean, minimal, and efficient Linux 
 | [Picom](https://github.com/yshui/picom) | Compositor |
 | [Polybar](https://github.com/polybar/polybar) | Status Bar |
 | [Kitty](https://sw.kovidgoyal.net/kitty/) | Terminal Emulator |
+| [Vim](https://www.vim.org/) | Text Editor Configuration |
 
 ## Prerequisites
 
@@ -22,14 +23,15 @@ Make sure Git and the following components are installed:
 - Picom
 - Polybar
 - Kitty
+- Vim
 
-### Installation
+## Installation
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/K1AN-M4R/dotfiles.git
-cd dotfiles
+git clone https://github.com/K1AN-M4R/Linux-Dotfiles.git
+cd Linux-Dotfiles
 ```
 
 Create configuration directories:
@@ -45,6 +47,7 @@ cp -r i3/. ~/.config/i3/
 cp -r picom/. ~/.config/picom/
 cp -r polybar/. ~/.config/polybar/
 cp -r kitty/. ~/.config/kitty/
+cp vim/.vimrc ~/.vimrc
 ```
 
 Reload your window manager or restart the relevant applications to apply the configurations.
@@ -52,14 +55,16 @@ Reload your window manager or restart the relevant applications to apply the con
 ## Structure
 
 ```text
-dotfiles/
+Linux-Dotfiles/
 ├── i3/
 ├── picom/
 ├── polybar/
 ├── kitty/
-└── README.md
+├── vim/
+├── README.md
+└── LICENSE
 ```
 
 ## License
 
-MIT License
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
